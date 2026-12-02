@@ -64,7 +64,7 @@
       "floci"
     ];
     masApps = {
-      "XCode" = 497799835;
+      #"XCode" = 497799835;
       #"Davinci Resolve" = 571213070;
       "Whatsapp" = 310633997;
       "PDFgear" = 6469021132;
