@@ -7,10 +7,12 @@
       "mas"
       "mole"
       "wimlib"
+      "floci"
     ];
     casks = [
       "zen"
       "affinity"
+      "figma"
       #"syntax-highlight"
       "mac-mouse-fix"
       "shottr"
@@ -60,7 +62,6 @@
       "zulufx"
       "zulu@25"
       "dotnet-sdk"
-      "floci"
     ];
     masApps = {
       #"XCode" = 497799835;
