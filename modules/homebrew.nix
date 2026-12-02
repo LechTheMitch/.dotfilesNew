@@ -56,7 +56,6 @@
       "rider"
       "pycharm"
       "android-studio"
-      "mysqlworkbench"
       "t3-code"
       "zulufx"
       "zulu@25"
