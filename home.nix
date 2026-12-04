@@ -19,6 +19,8 @@
     export CODEX_HOME="$XDG_CONFIG_HOME/codex"
     export DOCKER_CONFIG="$XDG_CONFIG_HOME/docker"
     export AWS_ENDPOINT_URL=http://localhost:4566
+    export DO_NOT_TRACK=1
+    export T3CODE_TELEMETRY_ENABLED=false
   '';
 
   imports = [
