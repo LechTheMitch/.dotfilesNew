@@ -41,6 +41,7 @@
       "clop"
       "forel"
       "lulu"
+      "handy"
 
       #Dev
       "orbstack"
