@@ -65,8 +65,8 @@
       "dotnet-sdk"
     ];
     masApps = {
-      #"XCode" = 497799835;
-      #"Davinci Resolve" = 571213070;
+      "XCode" = 497799835;
+      "Davinci Resolve" = 571213070;
       "Whatsapp" = 310633997;
       "PDFgear" = 6469021132;
       "MacPacker" = 6473273874;
